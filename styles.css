@@ -213,7 +213,18 @@ body {
     letter-spacing: 0.08em;
 }
 
-.skill-group p,
+.skill-tags {
+    margin: 0;
+}
+
+/* Each badge sets --skill-color inline; badges without a brand color stay neutral. */
+.skill-tags li {
+    --skill-color: var(--bs-secondary-color);
+    border-color: color-mix(in srgb, var(--skill-color) 35%, transparent);
+    background: color-mix(in srgb, var(--skill-color) 10%, transparent);
+    color: color-mix(in srgb, var(--skill-color) 30%, var(--bs-body-color));
+}
+
 .about-copy p {
     color: var(--bs-secondary-color);
     line-height: 1.75;
