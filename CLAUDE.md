@@ -28,6 +28,6 @@ In `styles.css`, use Bootstrap's `--bs-*` variables for neutral colors and `--ac
 
 **Project cards.** `.project-card` is `position: relative` and has one `stretched-link` that makes the whole card clickable. `.open-source-card` has several links, so it deliberately uses no `stretched-link`.
 
-**Sections.** Each section has an `id` that the navbar links to and a numbered eyebrow (`01 / Projekty`, `02 / Open Source`, …). When adding, removing or reordering sections, update the navbar and the numbering.
+**Sections.** Each section has an `id` that the navbar links to and a numbered eyebrow (`01 / Umiejętności`, `02 / Projekty`, …). When adding, removing or reordering sections, update the navbar and the numbering.
 
 **`script.js`** looks up elements by `id` and, apart from the modal, does not check that they exist. Removing or renaming `themeToggle`, `themeIcon` or `currentYear` in the HTML breaks the script.
