@@ -204,18 +204,6 @@ body {
     padding: 1.5rem;
 }
 
-.coming-soon {
-    display: inline-block;
-    padding: 0.35rem 0.6rem;
-    border-radius: 999px;
-    background: color-mix(in srgb, var(--accent) 10%, transparent);
-    color: var(--accent);
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-}
-
 .skill-group {
     padding: 1.35rem;
 }
